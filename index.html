@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hary Community - Quebra de Tebex + 3D Fixer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="navbar">
+    <div class="brand"><span>H</span> HARY <small>COMMUNITY</small></div>
+    <nav>
+      <a href="#planos">Planos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#pix">Pix</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-btn" href="https://discord.gg/CpnfSSn4Ex" target="_blank">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card reveal">
+        <img src="assets/banner.png" alt="Hary Community Quebra de Tebex + 3D Fixer">
+      </div>
+      <div class="hero-actions reveal">
+        <a class="btn primary" href="#planos">Ver planos</a>
+        <a class="btn secondary" href="https://discord.gg/CpnfSSn4Ex" target="_blank">Entrar no Discord</a>
+      </div>
+    </section>
+
+    <section id="planos" class="section reveal">
+      <p class="tag">Nossos planos</p>
+      <h1>Escolha seu acesso</h1>
+      <div class="plans">
+        <article class="plan">
+          <span class="icon">📅</span>
+          <h2>Diário</h2>
+          <p class="price">R$ <strong>35</strong>,00</p>
+          <ul><li>2 envios</li><li>Suporte ativo</li><li>Acesso seguro</li></ul>
+          <button onclick="buyPlan('Diário', 35)">Comprar Diário</button>
+        </article>
+        <article class="plan">
+          <span class="icon">⚡</span>
+          <h2>Semanal</h2>
+          <p class="price">R$ <strong>60</strong>,00</p>
+          <ul><li>10 envios / dia</li><li>Atualizações</li><li>Alta performance</li></ul>
+          <button onclick="buyPlan('Semanal', 60)">Comprar Semanal</button>
+        </article>
+        <article class="plan featured">
+          <span class="badge">Mais vendido</span>
+          <span class="icon">🚀</span>
+          <h2>Mensal</h2>
+          <p class="price">R$ <strong>150</strong>,00</p>
+          <ul><li>150 envios / dia</li><li>Conteúdo exclusivo</li><li>Resultado garantido</li></ul>
+          <button onclick="buyPlan('Mensal', 150)">Comprar Mensal</button>
+        </article>
+        <article class="plan lifetime">
+          <span class="icon">👑</span>
+          <h2>Lifetime</h2>
+          <p class="price">R$ <strong>300</strong>,00</p>
+          <ul><li>Ilimitado</li><li>Acesso vitalício</li><li>Desempenho máximo</li></ul>
+          <button onclick="buyPlan('Lifetime', 300)">Comprar Lifetime</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicos" class="section reveal">
+      <p class="tag">Discord oficial</p>
+      <h1>Hari Community</h1>
+      <div class="discord-box">
+        <pre id="discordText">╔═══════════════════════════════════
+╠⇒      「   」 [Hari] [Community ]「   」
+╠═══════════════════════════════════
+╠⇒「  」Serviços ╠
+╠⇒「  」 Bases FiveM ╠
+╠⇒「  」Scripts Exclusivos ╠
+╠⇒「  」Correção de mapas ╠
+╠⇒「  」Conversão de scripts ╠
+╠⇒「  」Conversão de carros ╠
+╠⇒「  」Correção de bugs ╠
+╠⇒「  」Programação em Geral ╠
+╠⇒「  」Dumps em Geral ╠
+╠⇒「  」Quebra Tebex + 3D Fix em Geral ╠
+╠⇒「  」Discord: https://discord.gg/CpnfSSn4Ex ╠</pre>
+        <div class="discord-actions">
+          <button onclick="copyDiscord()">Copiar divulgação</button>
+          <a class="btn secondary" href="https://discord.gg/CpnfSSn4Ex" target="_blank">Abrir convite</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pix" class="section reveal">
+      <p class="tag">Pagamento Pix</p>
+      <h1>Dados para pagamento</h1>
+      <div class="pix-card">
+        <div><span>Banco</span><strong>Neon</strong></div>
+        <div><span>Nome</span><strong>Diego Peral</strong></div>
+        <div><span>Chave Pix</span><strong id="pixKey">14991921433</strong></div>
+        <div><span>Valor</span><strong id="selectedPlan">Escolha um plano acima</strong></div>
+        <button onclick="copyPix()">Copiar chave Pix</button>
+      </div>
+    </section>
+
+    <section id="recursos" class="section reveal">
+      <p class="tag">Sistema avançado</p>
+      <h1>Recursos incluídos</h1>
+      <div class="features">
+        <div>✅ Corrige texturas</div>
+        <div>✅ Corrige materiais</div>
+        <div>✅ Corrige meshes</div>
+        <div>✅ Compatível com FiveM</div>
+        <div>🔒 Acesso seguro</div>
+        <div>☁️ Atualizações constantes</div>
+      </div>
+    </section>
+
+    <section class="stats reveal">
+      <div><strong>10k+</strong><span>Assets corrigidos</span></div>
+      <div><strong>500+</strong><span>Clientes</span></div>
+      <div><strong>99%</strong><span>Sucesso</span></div>
+      <div><strong>24h</strong><span>Suporte</span></div>
+    </section>
+
+    <section id="faq" class="section faq reveal">
+      <p class="tag">Dúvidas</p>
+      <h1>Perguntas frequentes</h1>
+      <details><summary>Como funciona?</summary><p>Escolha o plano, faça o Pix no valor selecionado e chame no Discord com o comprovante.</p></details>
+      <details><summary>É compatível com FiveM?</summary><p>Sim, o serviço foi feito para assets e modelos usados em servidores FiveM.</p></details>
+      <details><summary>Tem suporte?</summary><p>Sim, o suporte é feito pelo Discord da Hary Community.</p></details>
+      <details><summary>Como compro?</summary><p>Clique no plano, copie a chave Pix e envie o comprovante no Discord.</p></details>
+    </section>
+
+    <section id="comprar" class="cta reveal">
+      <h1>Entre agora para a Hary Community</h1>
+      <p>Quebra de Tebex + 3D Fixer com visual profissional, rápido e seguro.</p>
+      <a class="btn primary" href="#planos">Comprar agora</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Hary Community. Todos os direitos reservados.</p>
+  </footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-box">
+      <button class="close" onclick="closeModal()">×</button>
+      <h2 id="modalTitle">Plano</h2>
+      <p id="modalPrice"></p>
+      <div class="modal-pix">
+        <p><b>Banco:</b> Neon</p>
+        <p><b>Nome:</b> Diego Peral</p>
+        <p><b>Pix:</b> 14991921433</p>
+      </div>
+      <button onclick="copyPix()">Copiar chave Pix</button>
+      <a class="btn secondary" href="https://discord.gg/CpnfSSn4Ex" target="_blank">Enviar comprovante no Discord</a>
+    </div>
+  </div>
+
+  <div id="toast">Copiado!</div>
+  <script src="script.js"></script>
+</body>
+</html>
